@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Fit | Evolução Minimalista</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body class="light-mode">
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Apex<span>Fit</span></a>
+            <nav class="nav-menu">
+                <a href="#home">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#dados">Indicadores</a>
+                <a href="#ferramentas">Ferramentas</a>
+                <a href="#curiosidades">Fatos</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Mudar tema">🌓</button>
+                <button class="btn-nav">Começar</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content scroll-anim">
+            <span class="badge">Sua saúde em primeiro lugar</span>
+            <h1>Movimento é <br><span class="text-gradient">Liberdade.</span></h1>
+            <p>Um espaço minimalista projetado para todos. Sem distrações, apenas o seu foco, o seu ritmo e a sua evolução constante.</p>
+            <div class="hero-buttons">
+                <a href="#ferramentas" class="btn primary">Simular Meu Treino</a>
+                <a href="#sobre" class="btn secondary">Conhecer Método</a>
+            </div>
+        </div>
+        <div class="hero-visual scroll-anim">
+            <div class="abstract-shape"></div>
+        </div>
+    </section>
+
+    <section id="sobre" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-anim">
+                <h2>O Conceito Apex</h2>
+                <p>Acreditamos que a atividade física não deve ser intimidadora, mas sim um hábito natural e acolhedor para qualquer pessoa.</p>
+            </div>
+            <div class="grid-3-cols">
+                <div class="card-about scroll-anim">
+                    <div class="card-icon">⚡</div>
+                    <h3>Eficiência</h3>
+                    <p>Treinos estruturados cientificamente para maximizar seus resultados gastando o tempo certo.</p>
+                </div>
+                <div class="card-about scroll-anim">
+                    <div class="card-icon">🌱</div>
+                    <h3>Inclusão Total</h3>
+                    <p>Ambiente planejado para jovens, adultos, idosos, iniciantes ou atletas avançados.</p>
+                </div>
+                <div class="card-about scroll-anim">
+                    <div class="card-icon">🧠</div>
+                    <h3>Equilíbrio</h3>
+                    <p>Conectar a saúde mental ao fortalecimento físico através de um design que acalma e foca.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dados" class="stats-section section-padding bg-light-alt">
+        <div class="container">
+            <div class="section-header scroll-anim">
+                <h2>A Ciência do Movimento</h2>
+                <p>Indicadores globais comprovam o impacto direto de apenas 30 minutos diários de exercícios na longevidade.</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="chart-container scroll-anim">
+                    <h3>Redução de Riscos Cardíacos (%) por Semanas de Treino</h3>
+                    <div class="custom-chart" id="activityChart">
+                        </div>
+                </div>
+
+                <div class="table-container scroll-anim">
+                    <h3>Benefícios Estruturados</h3>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Frequência</th>
+                                <th>Foco Principal</th>
+                                <th>Impacto Estimado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2x na semana</td>
+                                <td>Manutenção Básica</td>
+                                <td>+20% Disposição</td>
+                            </tr>
+                            <tr>
+                                <td>3x na semana</td>
+                                <td>Ganho de Condicionamento</td>
+                                <td>+45% Resistência</td>
+                            </tr>
+                            <tr>
+                                <td>5x na semana</td>
+                                <td>Alta Performance e Saúde</td>
+                                <td>-50% Estresse Diário</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ferramentas" class="interactive-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-anim">
+                <h2>Ferramentas Práticas</h2>
+                <p>Simule sua condição atual e compare alternativas de rotinas ideais para seus objetivos.</p>
+            </div>
+
+            <div class="grid-2-cols">
+                <div class="tool-box scroll-anim">
+                    <h3>Calculadora de IMC & Meta</h3>
+                    <div class="form-group">
+                        <label for="weight">Peso (kg):</label>
+                        <input type="number" id="weight" placeholder="Ex: 70">
+                    </div>
+                    <div class="form-group">
+                        <label for="height">Altura (cm):</label>
+                        <input type="number" id="height" placeholder="Ex: 175">
+                    </div>
+                    <button id="btn-calc" class="btn primary full-width">Calcular Diagnóstico</button>
+                    <div id="calc-result" class="result-display">
+                        Insira os dados acima para ver o resultado.
+                    </div>
+                </div>
+
+                <div class="tool-box scroll-anim">
+                    <h3>Comparador de Foco de Treino</h3>
+                    <div class="form-group">
+                        <label for="select-goal">Escolha seu Objetivo:</label>
+                        <select id="select-goal">
+                            <option value="perda">Emagrecimento Saudável</option>
+                            <option value="ganho">Hipertrofia / Força</option>
+                            <option value="longevidade">Saúde & Longevidade</option>
+                        </select>
+                    </div>
+                    <div id="compare-result" class="compare-card">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="practices-section section-padding bg-light-alt">
+        <div class="container">
+            <div class="section-header scroll-anim">
+                <h2>Sustentabilidade e Inovação</h2>
+                <p>Nossa estrutura utiliza tecnologias limpas para criar um impacto positivo também fora da academia.</p>
+            </div>
+            <div class="grid-2-cols compliance">
+                <div class="practice-item scroll-anim">
+                    <h4>Equipamentos Auto-Sustentáveis</h4>
+                    <p>Parte dos nossos ergômetros (esteiras e bicicletas) converte a energia cinética gerada pelo seu treino em energia elétrica reutilizada pelo próprio prédio.</p>
+                </div>
+                <div class="practice-item scroll-anim">
+                    <h4>Zero Plástico & Hidratação Inteligente</h4>
+                    <p>Sistemas de filtragem molecular distribuídos pela estrutura reduzem a necessidade de garrafas descartáveis em até 98% ao ano.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="curiosidades" class="facts-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-anim">
+                <h2>Fatos & Números Extraordinários</h2>
+                <p>O que acontece nos bastidores do corpo humano quando você escolhe se mover.</p>
+            </div>
+            <div class="grid-3-cols">
+                <div class="card-fact scroll-anim">
+                    <div class="counter-num" data-target="600">0</div>
+                    <p>Músculos ativados no corpo em treinos integrados.</p>
+                </div>
+                <div class="card-fact scroll-anim">
+                    <div class="counter-num" data-target="30">0</div>
+                    <p>% de aumento médio na capacidade cognitiva e foco pós-treino.</p>
+                </div>
+                <div class="card-fact scroll-anim">
+                    <div class="counter-num" data-target="150">0</div>
+                    <p>Minutos recomendados pela OMS por semana para uma vida plena.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer section-padding">
+        <div class="container scroll-anim text-center">
+            <h2>O seu futuro começa no próximo passo.</h2>
+            <p class="footer-text">Não se trata de padrões estéticos, trata-se de liberdade, autonomia e longevidade. Descubra uma nova forma de viver.</p>
+            <hr class="footer-divider">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Apex Fit. Design Minimalista Profissional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" title="Voltar ao topo">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
